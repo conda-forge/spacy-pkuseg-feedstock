@@ -5,11 +5,11 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/s/spacy-pkuseg/spacy_pkuseg-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/s/spacy-pkuseg/spacy_pkuseg-{{ version }}.tar.gz
   sha256: b48078775afff34914375344d56f70a37ec044188ccaece3f70806fd322a47eb
 
 build:
-  number: 1
+  number: 2
   script: {{ PYTHON }} -m pip install . --no-deps -vv --no-build-isolation --disable-pip-version-check
 
 requirements:
